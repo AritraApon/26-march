@@ -10,5 +10,56 @@
   display: flex;
   animation: marquee 20s linear infinite;
 }
+@keyframes slideIn {
+  0% { transform: translateX(-100%); opacity: 0; }
+  50% { transform: translateX(20px); opacity: 1; }
+  100% { transform: translateX(0); opacity: 1; }
+}
+
+.animate-slideIn {
+  animation: slideIn 3s ease-in-out forwards;
+}
+@keyframes slideRight {
+  0% { transform: translateX(100%); opacity: 0; }
+  50% { transform: translateX(-20px); opacity: 1; }
+  100% { transform: translateX(0); opacity: 1; }
+}
+
+.animate-slideRight {
+  animation: slideRight 3s ease-in-out forwards;
+}
+@keyframes greenRed {
+  0%   { background-color: #16a34a; } /* Tailwind green-600 */
+  50%  { background-color: #dc2626; } /* Tailwind red-600 */
+  100% { background-color: #16a34a; }
+}
+
+.animate-greenRed {
+  animation: greenRed 4s ease-in-out infinite;
+}
+@keyframes borderPulse {
+  0%   { border-color: #16a34a; } /* Tailwind green-600 */
+  50%  { border-color: #dc2626; } /* Tailwind red-600 */
+  100% { border-color: #16a34a; }
+}
+
+.animate-borderPulse {
+  animation: borderPulse 3s ease-in-out infinite;
+}
+
+@keyframes shadowGlow {
+  0%   { box-shadow: 0 0 20px rgba(22, 163, 74, 0.8); }   /* Green glow */
+  50%  { box-shadow: 0 0 25px rgba(220, 38, 38, 0.8); }   /* Red glow */
+  100% { box-shadow: 0 0 20px rgba(22, 163, 74, 0.8); }   /* Back to green */
+}
+
+.animate-shadowGlow {
+  animation: shadowGlow 3s ease-in-out infinite;
+}
+
+
+
+
+
 
  @import "tailwindcss"
