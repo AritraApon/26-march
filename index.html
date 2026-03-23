@@ -23,7 +23,7 @@
 
 </head>
 
-<body class="max-w-[1440px] mx-auto pb-10  bg-[#00800049]">
+<body class="max-w-[1440px] mx-auto   bg-[#00800049]">
     <!-- navbar .. -->
     <nav class="">
         <div class="navbar bg-green-500 shadow-sm">
@@ -37,31 +37,35 @@
                         </svg>
                     </div>
                     <ul tabindex="-1"
-                        class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
-                        <li><a href="#">🏠 হোম</a></li>
-                        <li><a href="#">📜 ইতিহাস</a></li>
-                        <li><a href="#">👥 জাতীয় নেতা</a></li>
-                        <li><a href="#">🎖️ বীর শ্রেষ্ঠ</a></li>
-                        <li><a href="#">🇧🇩 জাতীয় প্রতীক</a></li>
-                        <li><a href="#">✍️ উক্তি</a></li>
-                        <li><a href="#">📞 যোগাযোগ</a></li>
+                        class="menu menu-sm dropdown-content bg-red-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+                        <li><a href="#home">হোম</a></li>
+                        <li><a href="#timeline">ঐতিহাসিক টাইমলাইন </a></li>
+                        <li><a href="#leader">জাতীয় নেতা</a></li>
+                        <li><a href="#fiter"> বীর শ্রেষ্ঠ</a></li>
+                        <li><a href="#symbol"> প্রতীক</a></li>
+                        <li><a href="#song">  সংগীত</a></li>
+                        <li><a href="#gallary">গ্যালারি</a></li>
+                        <li><a href="#quta"> উক্তি</a></li>
+                        <li><a href="#footer">যোগাযোগ</a></li>
                     </ul>
                 </div>
                 <div class="flex items-center">
                     <img src="./picture/—Pngtree—national monument of bangladesh jatiyo_6317389.png" alt="#"
                         class="w-10">
-                    <a class=" text-xl font-bold "> স্বাধীনতা দিবস</a>
+                    <a class=" text-xl font-bold animate-logoText "> স্বাধীনতা দিবস</a>
                 </div>
             </div>
             <div class="navbar-center hidden lg:flex ">
                 <ul class="menu menu-horizontal px-1 font-bold">
-                    <li><a href="#">🏠 হোম</a></li>
-                    <li><a href="#">📜 ইতিহাস</a></li>
-                    <li><a href="#">👥 জাতীয় নেতা</a></li>
-                    <li><a href="#">🎖️ বীর শ্রেষ্ঠ</a></li>
-                    <li><a href="#">🇧🇩 জাতীয় প্রতীক</a></li>
-                    <li><a href="#">✍️ উক্তি</a></li>
-                    <li><a href="#">📞 যোগাযোগ</a></li>
+                    <li><a href="#home">হোম</a></li>
+                    <li><a href="#timeline">ঐতিহাসিক টাইমলাইন </a></li>
+                    <li><a href="#leader">জাতীয় নেতা</a></li>
+                    <li><a href="#fiter"> বীর শ্রেষ্ঠ</a></li>
+                    <li><a href="#symbol"> জাতীয় প্রতীক</a></li>
+                    <li><a href="#song"> জাতীয় সংগীত</a></li>
+                    <li><a href="#gallary">গ্যালারি</a></li>
+                    <li><a href="#quta"> উক্তি</a></li>
+                    <li><a href="#footer">যোগাযোগ</a></li>
                 </ul>
             </div>
 
@@ -70,7 +74,7 @@
     </nav>
 
     <!-- hero section .. -->
-    <section class="  relative h-[500px]  flex items-center justify-center overflow-hidden">
+    <section id="home" class="  relative h-[500px]  flex items-center justify-center overflow-hidden">
         <!-- Background Video -->
         <video autoplay muted loop class="absolute inset-0 w-full h-full object-cover">
             <source src="./picture/hero-v-1.mp4" type="video/mp4">
@@ -82,7 +86,7 @@
 
         <!-- Text Content -->
         <div class="relative  text-center z-10">
-            <h1 class="text-5xl text-white font-bold mb-4">২৬ মার্চ স্বাধীনতা দিবস</h1>
+            <h1 class="animate-textLoop text-4xl md:text-8xl text-white font-bold mb-4">২৬ মার্চ স্বাধীনতা দিবস</h1>
             <p class="text-lg max-w-xl  text-white mx-auto">বাংলাদেশের স্বাধীনতার ৫৫ বছর পূর্তি উদযাপন</p>
             <button class="mt-6 px-6 py-3 bg-green-600 hover:bg-green-700 rounded-lg font-semibold">
                 ইতিহাস জানুন
@@ -93,28 +97,31 @@
 
     <!-- ঐতিহাসিক টাইমলাইন  -->
 
-    <section class="mt-20 w-11/12 mx-auto">
+    <section id="timeline" class="mt-20 w-11/12 mx-auto">
         <div>
-            <h1 class="text-4xl md:text-6xl font-bold text-center "> ঐতিহাসিক টাইমলাইন</h1>
+            <h1 class="text-4xl md:text-6xl font-bold text-center mb-10"> ঐতিহাসিক টাইমলাইন</h1>
         </div>
         <!-- card . -->
-        <div class=" grid grid-cols-2 md:grid-cols-8 gap-5 my-3 text-center">
+        <div class=" grid grid-cols-2 md:grid-cols-8 gap-5  my-3 text-center">
             <!-- 1 -->
-            <div class="border-3 animate-shadowGlow  hover:scale-105 hover:opacity-80  border-red-600 px-3 rounded-2xl py-10 bg-[#005f477e] shadow">
+            <div
+                class="border-3 animate-shadowGlow  hover:scale-105 hover:opacity-80  border-red-600 px-3 rounded-2xl py-10 bg-[#005f477e] shadow">
                 <h1 class="text-2xl font-extrabold text-red-700">১৯৫২:</h1>
                 <h3 class="text-xl font-bold "> ভাষা আন্দোলন</h3>
 
             </div>
 
             <!-- 2/ -->
-            <div class="border-3 animate-shadowGlow  hover:scale-105 hover:opacity-80 border-red-600 px-3 rounded-2xl py-10 bg-[#005f477e] shadow">
+            <div
+                class="border-3 animate-shadowGlow  hover:scale-105 hover:opacity-80 border-red-600 px-3 rounded-2xl py-10 bg-[#005f477e] shadow">
                 <h1 class="text-2xl font-extrabold text-red-700">১৯৬৬</h1>
                 <h3 class="text-xl font-bold "> ছয় দফা আন্দোলন </h3>
 
 
                 </p>
             </div>
-            <div class="border-3 animate-shadowGlow   hover:scale-105 hover:opacity-80 border-red-600 px-3 rounded-2xl py-10 bg-[#005f477e] shadow">
+            <div
+                class="border-3 animate-shadowGlow   hover:scale-105 hover:opacity-80 border-red-600 px-3 rounded-2xl py-10 bg-[#005f477e] shadow">
                 <h1 class="text-2xl font-extrabold text-red-700">১৯৬৯:</h1>
                 <h3 class="text-xl font-bold ">গণঅভ্যুত্থান </h3>
                 <!-- <p class="text-xl font-bold "> -->
@@ -122,21 +129,24 @@
             </div>
 
             <!-- 3 -->
-            <div class="border-3 animate-shadowGlow  hover:scale-105 hover:opacity-80 border-red-600 px-2 rounded-2xl py-10 bg-[#005f477e] shadow">
+            <div
+                class="border-3 animate-shadowGlow  hover:scale-105 hover:opacity-80 border-red-600 px-2 rounded-2xl py-10 bg-[#005f477e] shadow">
                 <h1 class="text-2xl font-extrabold text-red-700">১৯৭০</h1>
                 <h3 class="text-xl font-bold "> নির্বাচন</h3>
                 <!-- <p class="text-xl font-bold "> আওয়ামী লীগের বিজয় -->
 
                 <!-- </p> -->
             </div>
-            <div class="border-3 animate-shadowGlow   hover:scale-105 hover:opacity-80 border-red-600 px-2 rounded-2xl py-10 bg-[#005f477e] shadow">
+            <div
+                class="border-3 animate-shadowGlow   hover:scale-105 hover:opacity-80 border-red-600 px-2 rounded-2xl py-10 bg-[#005f477e] shadow">
                 <h1 class="text-2xl font-extrabold text-red-700">৭ মার্চ ১৯৭১ </h1>
                 <h3 class="text-xl font-bold "> </h3>
                 <p class="text-xl font-bold "> ভাষণ
 
                 </p>
             </div>
-            <div class="border-3 animate-shadowGlow  hover:scale-105 hover:opacity-80 border-red-600 px-2 rounded-2xl py-10 bg-[#005f477e] shadow">
+            <div
+                class="border-3 animate-shadowGlow  hover:scale-105 hover:opacity-80 border-red-600 px-2 rounded-2xl py-10 bg-[#005f477e] shadow">
                 <h1 class="text-2xl font-extrabold text-red-700">২৫ মার্চ ১৯৭১</h1>
                 <h3 class="text-xl font-bold "> </h3>
                 <p class="text-xl font-bold "> গণহত্যা শুরু
@@ -144,13 +154,15 @@
                 </p>
             </div>
             <!-- 4 -->
-            <div class="border-3 animate-shadowGlow  hover:scale-105 hover:opacity-80 border-red-600 px-3 rounded-2xl py-10 bg-[#005f477e] shadow">
+            <div
+                class="border-3 animate-shadowGlow  hover:scale-105 hover:opacity-80 border-red-600 px-3 rounded-2xl py-10 bg-[#005f477e] shadow">
                 <h1 class="text-2xl font-extrabold text-red-700">২৬ মার্চ ১৯৭১</h1>
                 <h3 class="text-xl font-bold "> </h3>
                 <p class="text-xl font-bold "> স্বাধীনতা ঘোষণা
                 </p>
             </div>
-            <div class="border-3 animate-shadowGlow  hover:scale-105 hover:opacity-80 border-red-600 px-3 rounded-2xl py-10 bg-[#005f477e] shadow">
+            <div
+                class="border-3 animate-shadowGlow  hover:scale-105 hover:opacity-80 border-red-600 px-3 rounded-2xl py-10 bg-[#005f477e] shadow">
                 <h1 class="text-2xl font-extrabold text-red-700">১৬ ডিসেম্বর ১৯৭১</h1>
                 <h3 class="text-xl font-bold "> </h3>
                 <p class="text-xl font-bold ">বিজয় দিবস
@@ -159,8 +171,21 @@
         </div>
     </section>
 
+
+    <section class="flex items-center justify-center mt-10">
+        <!-- Green Styled Audio Player -->
+        <div class="bg-green-600 p-6 rounded-xl shadow-lg">
+            <p class="text-2xl font-bold text-center">ধনধান্যে পুষ্পে ভরা</p>
+            <audio controls class="w-64">
+                <source src="./aduio/ধন ধান্য পুষ্প ভরা (যন্ত্রসংগীত) _ Dhono Dhanno Pushpo Bhora (Instrumental).mp3"
+                    type="audio/mpeg">
+                আপনার ব্রাউজার এই অডিও প্লেয়ার সাপোর্ট করে না।
+            </audio>
+        </div>
+    </section>
+
     <!--vashon -->
-    <section class=" w-11/12 py-16 mx-auto">
+    <section id="vashon" class=" w-11/12 py-16 mx-auto">
         <div>
             <h1 class="text-4xl md:text-6xl font-bold text-center "> স্বাধীনতা ঘোষণা</h1>
         </div>
@@ -195,14 +220,15 @@
 
 
     <!-- জাতীয় নেতা -->
-    <section class="w-11/12 mx-auto mt-20">
+    <section id="leader" class="w-11/12 mx-auto mt-20">
 
         <div>
-            <h1 class="text-4xl md:text-6xl font-bold text-center mb-20 ">জাতীয় নেতা </h1 >
+            <h1 class="text-4xl md:text-6xl font-bold text-center mb-20 ">জাতীয় নেতা </h1>
         </div>
 
         <div class="my-5 space-y-10">
-            <div class="flex  flex-col md:flex-row gap-3 py-4 shadow bg-[#00800048] rounded-r-2xl opacity-0 transform -translate-y-10 transition duration-1000 ease-in-out delay-200 scroll-left">
+            <div
+                class="flex  flex-col md:flex-row gap-3 py-4 shadow bg-[#00800048] rounded-r-2xl opacity-0 transform -translate-y-10 transition duration-1000 ease-in-out delay-200 scroll-left">
                 <div class="rounded-2xl ">
                     <img class="w-full md:w-95" src="./picture/Mawlana Bhashani.jpg" alt="">
                 </div>
@@ -229,7 +255,8 @@
             </div>
             <!-- 2 -->
             <div class="my-5">
-                <div class="flex flex-col md:flex-row gap-3  shadow rounded-2xl bg-[#00800048] opacity-0 transform translate-x-10 transition duration-1000 ease-in-out scroll-right">
+                <div
+                    class="flex flex-col md:flex-row gap-3  shadow rounded-2xl bg-[#00800048] opacity-0 transform translate-x-10 transition duration-1000 ease-in-out scroll-right">
                     <div class="space-y-5 text-center px-3 py-3 order-2">
                         <h1 class="text-4xl font-extrabold py-2">বঙ্গবন্ধু শেখ মুজিবুর রহমান</h1>
 
@@ -273,34 +300,38 @@
             </div>
             <!-- 3/?? -->
             <div class="my-5">
-                <div class=" mt-20 flex flex-col md:flex-row gap-3  shadow bg-[#00800048] rounded-r-2xl opacity-0 transform -translate-y-10 transition duration-1000 ease-in-out delay-200 scroll-left">
-                <div class="rounded-2xl shadow border ">
-                    <img class="w-full md:w-80" src="./picture/leader-03.jpeg" alt="">
-                </div>
-                <div class="space-y-5 text-center">
-                    <h1 class="text-4xl font-extrabold py-2">সৈয়দ নজরুল ইসলাম </h1>
-                    <p class="text-xl font-light"> মুক্তিযুদ্ধের সময় অস্থায়ী রাষ্ট্রপতির দায়িত্ব পালন করেন। তিনি
-                        মুক্তিযুদ্ধ পরিচালনায় রাজনৈতিক নেতৃত্ব দেন এবং প্রবাসী সরকারকে সংগঠিত রাখতে গুরুত্বপূর্ণ ভূমিকা
-                        রাখেন।
-                    </p>
-                    <div class="text-left px-2 ">
-                        <p class="underline  font-bold">মুক্তিযুদ্ধের প্রেক্ষাপটে সৈয়দ নজরুল ইসলাম ভূমিকা:
-                        </p>
-                        <ol class="text-sm ">
-                            <li>মুক্তিযুদ্ধকালীন প্রবাসী সরকারের অস্থায়ী রাষ্ট্রপতি হিসেবে নেতৃত্বদান।</li>
-                            <li>দেশের স্বাধীনতা ও সরকারের কার্যক্রম পরিচালনায় বঙ্গবন্ধুর পাশে গুরুত্বপূর্ণ সমর্থন।</li>
-                            <li>মুক্তিযুদ্ধের সময় জাতীয় ও আন্তর্জাতিক কূটনৈতিক সম্পর্ক মজবুত করা।</li>
-                            <li>মুক্তিযোদ্ধাদের সংগঠন ও পরিকল্পনায় সক্রিয় ভূমিকা পালন।</li>
-                            <li>স্বাধীন বাংলাদেশের প্রতিষ্ঠার জন্য রাজনৈতিক দিকনির্দেশনা প্রদান।</li>
-                        </ol>
+                <div
+                    class=" mt-20 flex flex-col md:flex-row gap-3  shadow bg-[#00800048] rounded-r-2xl opacity-0 transform -translate-y-10 transition duration-1000 ease-in-out delay-200 scroll-left">
+                    <div class="rounded-2xl shadow border ">
+                        <img class="w-full md:w-80" src="./picture/leader-03.jpeg" alt="">
                     </div>
+                    <div class="space-y-5 text-center">
+                        <h1 class="text-4xl font-extrabold py-2">সৈয়দ নজরুল ইসলাম </h1>
+                        <p class="text-xl font-light"> মুক্তিযুদ্ধের সময় অস্থায়ী রাষ্ট্রপতির দায়িত্ব পালন করেন। তিনি
+                            মুক্তিযুদ্ধ পরিচালনায় রাজনৈতিক নেতৃত্ব দেন এবং প্রবাসী সরকারকে সংগঠিত রাখতে গুরুত্বপূর্ণ
+                            ভূমিকা
+                            রাখেন।
+                        </p>
+                        <div class="text-left px-2 ">
+                            <p class="underline  font-bold">মুক্তিযুদ্ধের প্রেক্ষাপটে সৈয়দ নজরুল ইসলাম ভূমিকা:
+                            </p>
+                            <ol class="text-sm ">
+                                <li>মুক্তিযুদ্ধকালীন প্রবাসী সরকারের অস্থায়ী রাষ্ট্রপতি হিসেবে নেতৃত্বদান।</li>
+                                <li>দেশের স্বাধীনতা ও সরকারের কার্যক্রম পরিচালনায় বঙ্গবন্ধুর পাশে গুরুত্বপূর্ণ সমর্থন।
+                                </li>
+                                <li>মুক্তিযুদ্ধের সময় জাতীয় ও আন্তর্জাতিক কূটনৈতিক সম্পর্ক মজবুত করা।</li>
+                                <li>মুক্তিযোদ্ধাদের সংগঠন ও পরিকল্পনায় সক্রিয় ভূমিকা পালন।</li>
+                                <li>স্বাধীন বাংলাদেশের প্রতিষ্ঠার জন্য রাজনৈতিক দিকনির্দেশনা প্রদান।</li>
+                            </ol>
+                        </div>
 
+                    </div>
                 </div>
-            </div>
             </div>
             <!-- 4 -->
             <div class="my-5">
-                <div class="flex flex-col md:flex-row gap-3  shadow rounded-2xl bg-[#00800048] opacity-0 transform translate-x-10 transition duration-1000 ease-in-out scroll-right">
+                <div
+                    class="flex flex-col md:flex-row gap-3  shadow rounded-2xl bg-[#00800048] opacity-0 transform translate-x-10 transition duration-1000 ease-in-out scroll-right">
                     <div class="space-y-5 text-center px-3 py-3 order-2">
                         <h1 class="text-4xl font-extrabold py-2">তাজউদ্দিন আহমেদ</h1>
 
@@ -329,7 +360,8 @@
                 </div>
             </div>
             <!-- 5? -->
-            <div class=" mt-20 flex flex-col md:flex-row gap-3  shadow bg-[#00800048] rounded-2xl opacity-0 transform -translate-y-10 transition duration-1000 ease-in-out delay-200 scroll-left">
+            <div
+                class=" mt-20 flex flex-col md:flex-row gap-3  shadow bg-[#00800048] rounded-2xl opacity-0 transform -translate-y-10 transition duration-1000 ease-in-out delay-200 scroll-left">
                 <div class="rounded-2xl shadow border ">
                     <img class="w-full md:w-180" src="./picture/monsur ali.jpg" alt="">
                 </div>
@@ -353,7 +385,8 @@
                 </div>
             </div>
             <!-- 6 -->
-            <div class="  flex flex-col md:flex-row gap-3 my-5 shadow rounded-2xl bg-[#00800048] opacity-0 transform translate-x-10 transition duration-1000 ease-in-out scroll-right">
+            <div
+                class="  flex flex-col md:flex-row gap-3 my-5 shadow rounded-2xl bg-[#00800048] opacity-0 transform translate-x-10 transition duration-1000 ease-in-out scroll-right">
                 <div class="space-y-5 text-center px-3 py-3 order-2">
                     <h1 class="text-4xl font-extrabold py-2">আবুল হাসনাত মুহাম্মদ কামারুজ্জামান</h1>
 
@@ -389,7 +422,7 @@
 
 
     <!-- বীরশ্রেষ্ঠ? -->
-    <section class=" w-11/12 mx-auto mt-20">
+    <section id="fiter" class=" w-11/12 mx-auto mt-20">
         <div>
             <h1 class="text-4xl md:text-6xl font-bold text-center ">বীরশ্রেষ্ঠ</h1>
         </div>
@@ -456,7 +489,7 @@
 
 
     <!-- জাতীয় প্রতীক ও গৌরব -->
-    <section class=" w-11/12 mx-auto mt-20">
+    <section id="symbol" class=" w-11/12 mx-auto mt-20">
         <div>
             <h1 class="text-4xl md:text-6xl font-bold text-center ">জাতীয় প্রতীক ও গৌরব</h1>
         </div>
@@ -513,7 +546,7 @@
     </section>
 
 
-    <section class="mt-20 py-10">
+    <section id="song" class="mt-20 py-10">
         <div>
             <h1 class="text-4xl md:text-6xl font-bold text-center mb-5">জাতীয় সংগীত</h1>
         </div>
@@ -539,7 +572,8 @@
                 </div>
 
                 <!-- Audio Player -->
-                <div class="bg-green-500 p-6 rounded-lg shadow-md flex flex-col items-center animate-borderPulse border-5">
+                <div
+                    class="bg-green-500 p-6 rounded-lg shadow-md flex flex-col items-center animate-borderPulse border-5">
                     <h2 class="text-xl font-semibold mb-4">Play Audio</h2>
                     <audio controls class="w-full">
                         <source
@@ -554,7 +588,7 @@
 
 
 
-    <section class=" py-10 mt-20">
+    <section id="gallary" class=" py-10 mt-20">
         <div>
             <h1 class="text-4xl md:text-6xl font-bold text-center mb-10">জাতীয় গ্যালারি</h1>
         </div>
@@ -611,7 +645,7 @@
     </section>
 
 
-    <section class=" mt-20 py-10 mx-2">
+    <section id="quta" class=" mt-20 py-10 mx-2">
         <div>
             <h1 class="text-4xl md:text-6xl font-bold text-center mb-10">উক্তি </h1>
         </div>
@@ -623,7 +657,7 @@
                     <img class="" src="./picture/New Bangladesh.jpg" alt="">
                 </div>
                 <div id="quoteBox"
-                    class="flex items-center justify-center text-4xl text-center border-2 py-20 px-10 bg-red-500 rounded-2xl font-semibold text-gray-800 transition duration-700 ease-in-out">
+                    class="flex items-center justify-center text-4xl text-center border-8 border-green-500 py-20 px-10 bg-red-500 rounded-2xl font-semibold text-gray-800 transition duration-700 ease-in-out">
                     "সাহসী মানুষই ইতিহাস বদলায়।"
                 </div>
             </div>
@@ -631,7 +665,49 @@
     </section>
 
 
-
+    <footer id="footer" class="footer footer-horizontal footer-center mt-20 bg-red-800 text-base-content rounded p-10">
+        <nav class="grid grid-flow-col gap-3 text-white text-sm md:text-xl underline">
+            <a href="#home">হোম</a>
+            <a href="#timeline">ঐতিহাসিক টাইমলাইন </a>
+            <a href="#leader">জাতীয় নেতা</a>
+            <a href="#fiter"> বীর শ্রেষ্ঠ</a>
+            <a href="#symbol"> প্রতীক</a>
+            <a href="#song"> সংগীত</a>
+            <a href="#gallary">গ্যালারি</a>
+            <a href="#quta"> উক্তি</a>
+        </nav>
+        <nav>
+            <div class="grid grid-flow-col gap-4">
+                <a>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                        class="fill-current">
+                        <path
+                            d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z">
+                        </path>
+                    </svg>
+                </a>
+                <a>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                        class="fill-current">
+                        <path
+                            d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z">
+                        </path>
+                    </svg>
+                </a>
+                <a>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                        class="fill-current">
+                        <path
+                            d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z">
+                        </path>
+                    </svg>
+                </a>
+            </div>
+        </nav>
+        <aside>
+            <p>Copyright © {new Date().getFullYear()} - All right reserved by ACME Industries Ltd</p>
+        </aside>
+    </footer>
 
 
     <script src="node.js"></script>

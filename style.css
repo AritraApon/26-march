@@ -1,6 +1,9 @@
 *{
     font-family: "Hind Siliguri", sans-serif;
 }
+html {
+  scroll-behavior: smooth;
+}
 @keyframes marquee {
   0% { transform: translateX(0%); }
   100% { transform: translateX(-50%); }
@@ -57,7 +60,27 @@
   animation: shadowGlow 3s ease-in-out infinite;
 }
 
+@keyframes textLoop {
+  0%   { opacity: 0; transform: translateY(20px); }
+  25%  { opacity: 1; transform: translateY(0); }
+  50%  { opacity: 0; transform: translateY(-20px); }
+  75%  { opacity: 1; transform: translateY(0); }
+  100% { opacity: 0; transform: translateY(20px); }
+}
 
+.animate-textLoop {
+  animation: textLoop 6s ease-in-out infinite;
+}
+
+@keyframes logoText {
+  0%   { color: #16a34a; }   /* Green */
+  50%  { color: #dc2626; }   /* Red */
+  100% { color: #16a34a; }   /* Back to Green */
+}
+
+.animate-logoText {
+  animation: logoText 4s ease-in-out infinite;
+}
 
 
 

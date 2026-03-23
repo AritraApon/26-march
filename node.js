@@ -31,3 +31,5 @@ const quotes = [
 });
 
 document.querySelectorAll(".scroll-left, .scroll-right").forEach(el => observer.observe(el));
+
+
